@@ -1,0 +1,11 @@
+
+bin/
+obj/
+packages/
+TKHiS-KioskHub/bin/
+TKHiS-KioskBrowser/bin/
+TKHiS-KioskLauncher/bin/
+TKHiS-KioskHub/obj/
+TKHiS-KioskBrowser/obj/
+TKHiS-KioskLauncher/obj/
+.fake
