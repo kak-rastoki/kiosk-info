@@ -57,7 +57,7 @@ jobs:
 
     env:
       Solution_Name: TKHiS-KioskHub.sln                        # Replace with your solution name, i.e. MyWpfApp.sln.
-      Wap_Project_Directory: bin
+      Wap_Project_Directory: TKHiS-KioskHub
       
     steps:
     - name: Checkout
