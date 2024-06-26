@@ -3,7 +3,7 @@ using CefSharp.WinForms;
 using System;
 using System.Windows.Forms;
 
-namespace HiTechBrowser
+namespace KioskBrowser
 {
     static class Program
     {

@@ -1,35 +1,7 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\",
+  "WorkspaceRootPath": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\",
   "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kiosklauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|solutionrelative:kiosklauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
     {
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|KioskBrowser||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
@@ -40,41 +12,69 @@
       "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|KioskHub||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskhub\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kiosklauncher\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|solutionrelative:kiosklauncher\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
-      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\form1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|c:\\users\\thedayg0ne\\documents\\github\\pro100byte\\tkhis-kioskhub\\kiosklauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|solutionrelative:kiosklauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\properties\\resources.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskhub\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|solutionrelative:kioskhub\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kiosklauncher\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|solutionrelative:kiosklauncher\\properties\\resources.resx||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\kioskbrowser\\form1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
       "RelativeMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|solutionrelative:kioskbrowser\\form1.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kiosklauncher\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\documents\\github\\pro100byte\\tkhis-kioskhub\\kioskbrowser\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskhub\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+      "AbsoluteMoniker": "D:0:0:{BE6324CC-02FE-4E20-AF6D-4596B15BCBD8}|KioskHub\\KioskHub.csproj|c:\\users\\thedayg0ne\\documents\\github\\pro100byte\\tkhis-kioskhub\\kioskhub\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1124D112-1B6A-48A8-BE6D-E8D55AD5EFE2}|KioskBrowser\\KioskBrowser.csproj|c:\\users\\thedayg0ne\\desktop\\kioskhub\\kioskbrowser\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+      "AbsoluteMoniker": "D:0:0:{ADDAAB57-F28C-4096-AB63-EA16A90FAC39}|KioskLauncher\\KioskLauncher.csproj|c:\\users\\thedayg0ne\\documents\\github\\pro100byte\\tkhis-kioskhub\\kiosklauncher\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|6185191f-1008-4fb2-a715-3a4e4f27e610"
     }
   ],
   "DocumentGroupContainers": [
@@ -84,28 +84,28 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "KioskHub\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.Designer.cs",
               "RelativeToolTip": "KioskHub\\Form1.Designer.cs",
-              "ViewState": "AQIAAGgAAAAAAAAAAAAhwJwAAAA5AAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAIAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T16:07:09.176Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 15,
               "Title": "Resources.resx",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Properties\\Resources.resx",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "KioskBrowser\\Properties\\Resources.resx",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Properties\\Resources.resx",
               "RelativeToolTip": "KioskBrowser\\Properties\\Resources.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
               "WhenOpened": "2024-06-25T15:19:26.804Z",
@@ -113,11 +113,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 12,
               "Title": "Resources.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Properties\\Resources.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Properties\\Resources.Designer.cs",
               "RelativeDocumentMoniker": "KioskBrowser\\Properties\\Resources.Designer.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Properties\\Resources.Designer.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Properties\\Resources.Designer.cs",
               "RelativeToolTip": "KioskBrowser\\Properties\\Resources.Designer.cs",
               "ViewState": "AQIAACQAAAAAAAAAAAAAAAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -126,11 +126,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 14,
               "Title": "Resources.resx",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\Properties\\Resources.resx",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "KioskLauncher\\Properties\\Resources.resx",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\Properties\\Resources.resx",
               "RelativeToolTip": "KioskLauncher\\Properties\\Resources.resx",
               "ViewState": "AQIAAEQAAAAAAAAAAAAcwHcAAACKAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
@@ -139,11 +139,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 13,
               "Title": "Resources.resx",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Properties\\Resources.resx",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Properties\\Resources.resx",
               "RelativeDocumentMoniker": "KioskHub\\Properties\\Resources.resx",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Properties\\Resources.resx",
               "RelativeToolTip": "KioskHub\\Properties\\Resources.resx",
               "ViewState": "AQIAAEYAAAAAAAAAAAAUwHoAAAAEAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
@@ -152,24 +152,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 7,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.cs",
               "RelativeDocumentMoniker": "KioskHub\\Form1.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.cs",
               "RelativeToolTip": "KioskHub\\Form1.cs",
-              "ViewState": "AQIAAHoAAAAAAAAAAAAAAK0AAAB1AAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAVAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T14:26:05.876Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 10,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.cs",
               "RelativeDocumentMoniker": "KioskHub\\Form1.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "KioskHub\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T14:24:28.118Z",
@@ -177,11 +177,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Program.cs",
               "RelativeDocumentMoniker": "KioskHub\\Program.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\Program.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\Program.cs",
               "RelativeToolTip": "KioskHub\\Program.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAASAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -190,13 +190,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\Program.cs",
               "RelativeDocumentMoniker": "KioskLauncher\\Program.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\Program.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\Program.cs",
               "RelativeToolTip": "KioskLauncher\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAANAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA3AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T14:20:39.679Z",
               "EditorCaption": ""
@@ -205,9 +205,9 @@
               "$type": "Document",
               "DocumentIndex": 16,
               "Title": "Form1.resx",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.resx",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.resx",
               "RelativeDocumentMoniker": "KioskBrowser\\Form1.resx",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.resx",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.resx",
               "RelativeToolTip": "KioskBrowser\\Form1.resx",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
               "WhenOpened": "2024-06-25T14:04:19.057Z",
@@ -215,11 +215,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 11,
               "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "KioskBrowser\\Form1.Designer.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.Designer.cs",
               "RelativeToolTip": "KioskBrowser\\Form1.Designer.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAVAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -228,11 +228,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 0,
               "Title": "KioskBrowser",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\KioskBrowser.csproj",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\KioskBrowser.csproj",
               "RelativeDocumentMoniker": "KioskBrowser\\KioskBrowser.csproj",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\KioskBrowser.csproj",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\KioskBrowser.csproj",
               "RelativeToolTip": "KioskBrowser\\KioskBrowser.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2024-06-25T14:02:51.875Z",
@@ -240,11 +240,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "KioskHub",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\KioskHub.csproj",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\KioskHub.csproj",
               "RelativeDocumentMoniker": "KioskHub\\KioskHub.csproj",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskHub\\KioskHub.csproj",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskHub\\KioskHub.csproj",
               "RelativeToolTip": "KioskHub\\KioskHub.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2024-06-25T14:00:54.032Z",
@@ -252,11 +252,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 1,
               "Title": "KioskLauncher",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\KioskLauncher.csproj",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\KioskLauncher.csproj",
               "RelativeDocumentMoniker": "KioskLauncher\\KioskLauncher.csproj",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskLauncher\\KioskLauncher.csproj",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskLauncher\\KioskLauncher.csproj",
               "RelativeToolTip": "KioskLauncher\\KioskLauncher.csproj",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2024-06-25T13:59:21.205Z",
@@ -264,24 +264,24 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.cs",
               "RelativeDocumentMoniker": "KioskBrowser\\Form1.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.cs",
               "RelativeToolTip": "KioskBrowser\\Form1.cs",
-              "ViewState": "AQIAAAMAAAAAAAAAAAAAADYAAAAMAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T13:55:26.766Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 9,
               "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.cs",
               "RelativeDocumentMoniker": "KioskBrowser\\Form1.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "RelativeToolTip": "KioskBrowser\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T13:54:58.89Z",
@@ -289,13 +289,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Program.cs",
               "RelativeDocumentMoniker": "KioskBrowser\\Program.cs",
-              "ToolTip": "C:\\Users\\TheDayG0ne\\Desktop\\KioskHub\\KioskBrowser\\Program.cs",
+              "ToolTip": "C:\\Users\\TheDayG0ne\\Documents\\GitHub\\PRO100BYTE\\TKHiS-KioskHub\\KioskBrowser\\Program.cs",
               "RelativeToolTip": "KioskBrowser\\Program.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAACIAAAAAAAAA",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAA1AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-06-25T13:54:24.015Z",
               "EditorCaption": ""

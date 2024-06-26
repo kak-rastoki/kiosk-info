@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using System.Threading;
 
-namespace HiTechLaunch
+namespace KioskLauncher
 {
     class Program
     {

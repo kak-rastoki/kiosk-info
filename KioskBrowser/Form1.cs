@@ -2,7 +2,7 @@
 using System;
 using System.Windows.Forms;
 
-namespace HiTechBrowser
+namespace KioskBrowser
 {
     public partial class Form1 : Form
     {

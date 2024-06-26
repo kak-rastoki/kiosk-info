@@ -1,4 +1,4 @@
-﻿namespace HiTechBrowser
+﻿namespace KioskBrowser
 {
     partial class Form1
     {
