@@ -111,67 +111,67 @@ namespace LauncherApp
 
         private void button1_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/osnovnye-svedeniya/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/osnovnye-svedeniya/"); // Открыть ссылку при клике
         }
 
         private void button2_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/svidetelstvo-o-gosudarstvennoj-akkreditaczii/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/svidetelstvo-o-gosudarstvennoj-akkreditaczii/"); // Открыть ссылку при клике
         }
 
         private void button3_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/dokumenty-terminal/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/dokumenty-terminal/"); // Открыть ссылку при клике
         }
 
         private void label3_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://pro100byte.ru"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://pro100byte.ru"); // Открыть ссылку при клике
         }
 
         private void button5_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2015/01/Постановление-на-сайт.pdf"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2015/01/Постановление-на-сайт.pdf"); // Открыть ссылку при клике
         }
 
         private void button4_Click_1(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2020/11/vypiska-iz-reestra-liczenzij-_-l035-01237-19-00256835-1.pdf"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2020/11/vypiska-iz-reestra-liczenzij-_-l035-01237-19-00256835-1.pdf"); // Открыть ссылку при клике
         }
 
         private void button6_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/platnye-obrazovatelnye-uslugi/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/platnye-obrazovatelnye-uslugi/"); // Открыть ссылку при клике
         }
 
         private void button7_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/obrazovanie-terminal/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/obrazovanie-terminal/"); // Открыть ссылку при клике
         }
 
         private void button8_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2020/11/Результаты-приема.pdf"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/wp-content/uploads/2020/11/Результаты-приема.pdf"); // Открыть ссылку при клике
         }
 
         private void button9_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/informacziya-o-rezultatah-perevoda-vosstanovleniya-i-otchisleniya/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/informacziya-o-rezultatah-perevoda-vosstanovleniya-i-otchisleniya/"); // Открыть ссылку при клике
         }
 
         private void button12_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/vakantnye-mesta-dlya-priema-perevoda/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/svedeniya-ob-obrazovatelnoj-organiz/vakantnye-mesta-dlya-priema-perevoda/"); // Открыть ссылку при клике
         }
 
         private void button11_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/informacziya-o-rukovoditele-obrazovatelnoj-organizaczii-i-zamestitelyah/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/informacziya-o-rukovoditele-obrazovatelnoj-organizaczii-i-zamestitelyah/"); // Открыть ссылку при клике
         }
 
         private void button10_Click(object sender, EventArgs e)
         {
-            System.Diagnostics.Process.Start(@"KioskBrowser.exe", "--link=https://tehnikum19.ru/priyomnaya-komissiya/"); // Открыть ссылку при клике
+            System.Diagnostics.Process.Start(@"C:\KioskHub\KioskBrowser.exe", "--link=https://tehnikum19.ru/priyomnaya-komissiya/"); // Открыть ссылку при клике
         }
     }
 }

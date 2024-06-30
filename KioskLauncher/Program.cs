@@ -6,10 +6,10 @@ namespace KioskLauncher
     class Program
     {
         // Путь к исполняемому файлу KioskHub.exe
-        private const string KH_PATH = @"KioskHub.exe";
+        private const string KH_PATH = @"C:\KioskHub\KioskHub.exe";
 
         // Путь к исполняемому файлу KioskBrowser.exe
-        private const string KB_PATH = @"KioskBrowser.exe";
+        private const string KB_PATH = @"C:\KioskHub\KioskBrowser.exe";
 
         static void Main(string[] args)
         {
